@@ -1,0 +1,13 @@
+node_modules/
+dist/
+
+*.tsbuildinfo
+
+vite.config.js
+vite.config.d.ts
+
+package-lock 2.json
+tsconfig.app 2.tsbuildinfo
+tsconfig.node 2.tsbuildinfo
+
+.DS_Store

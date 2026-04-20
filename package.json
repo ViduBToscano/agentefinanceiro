@@ -1,0 +1,28 @@
+{
+  "name": "finance-copilot-platform",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "node ./node_modules/vite/dist/node/cli.js",
+    "build": "node ./node_modules/typescript/lib/tsc.js -b && node ./node_modules/vite/dist/node/cli.js build",
+    "preview": "node ./node_modules/vite/dist/node/cli.js preview"
+  },
+  "dependencies": {
+    "gensync": "^1.0.0-beta.2",
+    "lucide-react": "^1.8.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "semver": "^6.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@vitejs/plugin-react-swc": "^4.3.0",
+    "picomatch": "^4.0.3",
+    "postcss": "^8.5.10",
+    "typescript": "^5.6.3",
+    "vite": "^7.0.0"
+  }
+}
